@@ -1,0 +1,10 @@
+.legal .nav { position: sticky; }
+.legal__main { max-width: 46rem; padding-top: 72px; padding-bottom: 96px; }
+.legal h1 { font-family: var(--display); font-weight: 200; font-stretch: 112%; font-size: clamp(40px, 6vw, 72px); line-height: 1.02; margin: 16px 0 48px; }
+.legal__meta { color: var(--ink-3); font-size: 14px; }
+.legal section { padding: 24px 0; border-top: 1px solid var(--line-day); }
+.legal h2 { font-size: 17px; font-weight: 500; margin-bottom: 8px; }
+.legal section p { color: var(--ink-2); }
+.legal .todo { color: var(--gold-ink); }
+.legal__back { margin-top: 48px; }
+.legal__back a { display: inline-block; padding-block: 3px; }
